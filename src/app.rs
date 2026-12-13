@@ -18,6 +18,9 @@ use tokio::sync::{Mutex, Notify, Semaphore};
 use tokio_util::sync::CancellationToken;
 use uuid::Uuid;
 
+#[cfg(test)]
+mod client_progress;
+
 pub struct App {
     pub config: Config,
     pub store: Store,
