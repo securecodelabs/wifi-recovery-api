@@ -56,4 +56,4 @@ The [three-round review report](docs/review-20261124.md) records the fixes inclu
 
 ## Releases
 
-Release publication requires an explicit user request. The manual release workflow requires an existing matching version tag, runs the checks, validates the executable version, and publishes only the executable and its SHA-256 checksum. The first release, v0.1.0, uses the locally built executable covered by the Radeon validation report; subsequent CI builds may have different binary hashes. Release notes identify the source revision and the published asset checksum.
+For an authorized release, push a new `vX.Y.Z` tag. GitHub Actions runs CI and publishes the release. The workflow validates the executable version and publishes the executable and its SHA-256 checksum. The first release, v0.1.0, uses the locally built executable covered by the Radeon validation report; subsequent CI builds may have different binary hashes. Release notes identify the source revision and the published asset checksum.
