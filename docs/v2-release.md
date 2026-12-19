@@ -4,12 +4,12 @@ Use this matched set for the v2 service and CLI:
 
 | Project | Version |
 | --- | --- |
-| [wifi-gpu-public](https://github.com/securecodelabs/wifi-gpu-public/releases/tag/v0.18.0) | 0.18.0 |
-| [wifi-wordlists-public](https://github.com/securecodelabs/wifi-wordlists-public/releases/tag/v0.10.0) | 0.10.0 |
-| [wifi-cap2hashcat-public](https://github.com/securecodelabs/wifi-cap2hashcat-public/releases/tag/v0.4.0) | 0.4.0 |
-| [wifi-recovery-api-public](https://github.com/securecodelabs/wifi-recovery-api-public/releases/tag/v0.4.1) | 0.4.1 |
-| [wifi-recovery-client-public](https://github.com/securecodelabs/wifi-recovery-client-public/releases/tag/v0.6.0) | 0.6.0 |
-| [wifi-recovery-deploy-public](https://github.com/securecodelabs/wifi-recovery-deploy-public/releases/tag/v0.3.1) | 0.3.1 |
+| [wifi-gpu](https://github.com/securecodelabs/wifi-gpu/releases/tag/v0.18.0) | 0.18.0 |
+| [wifi-wordlists](https://github.com/securecodelabs/wifi-wordlists/releases/tag/v0.10.0) | 0.10.0 |
+| [wifi-cap2hashcat](https://github.com/securecodelabs/wifi-cap2hashcat/releases/tag/v0.4.0) | 0.4.0 |
+| [wifi-recovery-api](https://github.com/securecodelabs/wifi-recovery-api/releases/tag/v0.4.1) | 0.4.1 |
+| [wifi-recovery-client](https://github.com/securecodelabs/wifi-recovery-client/releases/tag/v0.6.0) | 0.6.0 |
+| [wifi-recovery-deploy](https://github.com/securecodelabs/wifi-recovery-deploy/releases/tag/v0.3.1) | 0.3.1 |
 
 The engine, API and client use protocol/checkpoint v2. The helper's catalog,
 library and preparation formats have their own versions. Old command aliases,

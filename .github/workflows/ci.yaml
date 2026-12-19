@@ -44,7 +44,7 @@ jobs:
       - name: Read-only progress compatibility with the released client
         run: |
           client="$RUNNER_TEMP/progress-client"
-          curl --fail --silent --show-error --location --output "$client" https://github.com/securecodelabs/wifi-recovery-client-public/releases/download/v0.6.0/wifi-recovery-client-linux-amd64
+          curl --fail --silent --show-error --location --output "$client" https://github.com/securecodelabs/wifi-recovery-client/releases/download/v0.6.0/wifi-recovery-client-linux-amd64
           printf '%s  %s\n' e29b96609993cbab0bbdd50ceae6c029d31547345b3a637b41dc5af04fadc88c "$client" | sha256sum --check --status
           chmod +x "$client"
           WIFI_TEST_CLIENT="$client" cargo +1.93.0 test --locked --lib app::client_progress::client_reads_stored_progress -- --ignored --exact
